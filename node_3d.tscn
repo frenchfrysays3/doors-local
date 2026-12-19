@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c4s7u8ilto86f"]
+
+[node name="Node3D" type="Node3D" unique_id=1792253018]
+
+[node name="Control" type="Control" parent="." unique_id=1922626586]
+self_modulate = Color(18.892157, 18.892157, 18.892157, 0)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
